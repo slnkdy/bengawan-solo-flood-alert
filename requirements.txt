@@ -1,0 +1,14 @@
+numpy
+pandas
+pyarrow
+zarr>=3
+fsspec
+aiohttp
+matplotlib
+cartopy
+pillow
+pytest
+scipy
+geopandas
+shapely
+scikit-learn

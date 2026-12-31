@@ -1,0 +1,7 @@
+first_day,last_day,report,model_m3s,model_alert
+2007-12-26,2008-01-07,"Largest flood on record in Bojonegoro, 165 villages",1100,normal
+2009-02-01,2009-02-07,"About 15 m, red alert, 116 villages (early February, exact days not given)",3330,danger
+2009-02-20,2009-02-22,100 villages,1440,normal
+2016-11-26,2016-12-01,"14.99 m on 1 December, close to red alert",2050,watch
+2018-02-23,2018-02-24,"15.04 m, red alert",2060,watch
+2025-01-22,2025-01-22,"Red alert, six villages",1010,normal
